@@ -18,7 +18,7 @@ DespairGen is a fan-made modification of LifeGen that expands on the original ex
 
 DespairGen is built around the idea that **your cat's story is yours to fuck up.**
 
-## ✨ Features
+## Features
 
 -  **Dark Forest & StarClan faith systems**
 -  **Expanded afterlife gameplay**
@@ -30,7 +30,7 @@ DespairGen is built around the idea that **your cat's story is yours to fuck up.
 -  **Expanded cat profile information**
 - And plenty of smaller gameplay and UI changes
 
-## 📦 Download
+## Download
 
 ### DespairGen v0.6.2
 
@@ -38,7 +38,7 @@ DespairGen is built around the idea that **your cat's story is yours to fuck up.
 
 This is the current stable public release.
 
-## 📜 Changelog
+## Changelog
 
 See the full **[DespairGen v0.6.1 changelog](changelog.txt)**.
 
@@ -54,10 +54,6 @@ Please report it through the **DespairGen Discord** with as much information as 
 - Any error message or crash log you received
 
 Screenshots are also extremely helpful.
-
-## Running From Source
-
-DespairGen can also be run directly from its source code.
 
 ## Credits
 
